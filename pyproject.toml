@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-ttp-toolset-offline"
+description = "Offline-ready, memory-guarded repackaging of Comfyui_TTP_Toolset with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.0.6"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-ttp-toolset-offline"
+Upstream = "https://github.com/TTPlanetPig/Comfyui_TTP_Toolset.git"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "Comfyui_TTP_Toolset (Offline)"
+Icon = ""
