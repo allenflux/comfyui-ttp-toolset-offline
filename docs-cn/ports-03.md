@@ -1,4 +1,4 @@
-# Comfyui\_TTP\_Toolset · 接线图册
+# TTP Toolset · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)
 
@@ -19,15 +19,7 @@
 
 工作流标识 `TTP_Smart_Tile_Set_Preview_Experimental`　·　菜单 `TTP/Smart Tile`
 
-```mermaid
-flowchart LR
-    N["TTP Smart Tile Set Preview"]
-    A["tile_set · TTP_SMART_TILE_SET<br/>mode · COMBO<br/>selected_index · INT<br/>thumbnail_size · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE<br/>info · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP Smart Tile Set Preview · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -46,15 +38,7 @@ flowchart LR
 
 工作流标识 `TTP_Smart_Tile_Stack_Order_Experimental`　·　菜单 `TTP/Smart Tile`
 
-```mermaid
-flowchart LR
-    N["TTP Smart Tile Stack Order"]
-    A["tile_set · TTP_SMART_TILE_SET<br/>tile_order · STRING<br/>top_order · COMBO<br/>composite_mode · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["tile_set · TTP_SMART_TILE_SET<br/>order_json · STRING<br/>summary · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP Smart Tile Stack Order · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -73,15 +57,7 @@ flowchart LR
 
 工作流标识 `TTPlanet_Tile_Preprocessor_Simple`　·　菜单 `TTP/TILE`
 
-```mermaid
-flowchart LR
-    N["TTP Tile Preprocessor Simple"]
-    A["image · IMAGE<br/>scale_factor · FLOAT<br/>blur_strength · FLOAT"] -->|必填| N
-    N -->|输出| Z["image_output · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP Tile Preprocessor Simple · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -96,15 +72,7 @@ flowchart LR
 
 工作流标识 `TTP_text_mix`　·　菜单 `TTP/text`
 
-```mermaid
-flowchart LR
-    N["TTP_text_mix"]
-    A["text1 · STRING<br/>text2 · STRING<br/>text3 · STRING<br/>template · STRING"] -->|必填| N
-    N -->|输出| Z["text1 · STRING<br/>text2 · STRING<br/>text3 · STRING<br/>final_text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP_text_mix · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -123,17 +91,7 @@ flowchart LR
 
 工作流标识 `LTXVFirstLastFrameControl_TTP`　·　菜单 `conditioning/video_models`
 
-```mermaid
-flowchart LR
-    N["LTX First Last Frame Control (TTP)"]
-    A["vae · VAE<br/>latent · LATENT<br/>first_strength · FLOAT<br/>last_strength · FLOAT"] -->|必填| N
-    B["first_image · IMAGE<br/>last_image · IMAGE"] -->|可选| N
-    N -->|输出| Z["latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX First Last Frame Control (TTP) · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -151,17 +109,7 @@ flowchart LR
 
 工作流标识 `LTXVMiddleFrame_TTP`　·　菜单 `conditioning/video_models`
 
-```mermaid
-flowchart LR
-    N["LTX Middle Frame (TTP)"]
-    A["image · IMAGE<br/>position · FLOAT<br/>strength · FLOAT"] -->|必填| N
-    B["middle_frames · *"] -->|可选| N
-    N -->|输出| Z["middle_frames · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX Middle Frame (TTP) · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -177,17 +125,7 @@ flowchart LR
 
 工作流标识 `LTXVContext_TTP`　·　菜单 `conditioning/video_models`
 
-```mermaid
-flowchart LR
-    N["LTX Video Context (TTP)"]
-    A["previous_video · IMAGE<br/>vae · VAE<br/>latent · LATENT<br/>context_latent_frames · INT"] -->|必填| N
-    B["context_strength · FLOAT"] -->|可选| N
-    N -->|输出| Z["latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX Video Context (TTP) · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -204,15 +142,7 @@ flowchart LR
 
 工作流标识 `TeaCacheHunyuanVideoSampler`　·　菜单 `sampling/custom_sampling`
 
-```mermaid
-flowchart LR
-    N["TTP_TeaCache HunyuanVideo Sampler"]
-    A["noise · NOISE<br/>guider · GUIDER<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["output · LATENT<br/>denoised_output · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP_TeaCache HunyuanVideo Sampler · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

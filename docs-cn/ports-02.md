@@ -1,4 +1,4 @@
-# Comfyui\_TTP\_Toolset · 接线图册
+# TTP Toolset · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `TTP_Smart_Tile_Composite_Override_Experimental`　·　菜单 `TTP/Smart Tile`
 
-```mermaid
-flowchart LR
-    N["TTP Smart Tile Composite Override"]
-    A["tile_set · TTP_SMART_TILE_SET<br/>selector_type · COMBO<br/>selector · STRING<br/>unmatched_mode · COMBO<br/>另有 12 项"] -->|必填| N
-    N -->|输出| Z["tile_set · TTP_SMART_TILE_SET<br/>composite_json · STRING<br/>summary · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP Smart Tile Composite Override · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -59,17 +51,7 @@ flowchart LR
 
 工作流标识 `TTP_Smart_Tile_Image_Upscale_Prep_Experimental`　·　菜单 `TTP/Smart Tile`
 
-```mermaid
-flowchart LR
-    N["TTP Smart Tile Image Upscale Prep"]
-    A["image · IMAGE<br/>scale · FLOAT<br/>round_to · INT<br/>resampling · COMBO<br/>另有 2 项"] -->|必填| N
-    B["upscale_model · UPSCALE_MODEL"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>info · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP Smart Tile Image Upscale Prep · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -89,17 +71,7 @@ flowchart LR
 
 工作流标识 `TTP_Smart_Tile_Interactive_Crop_Experimental`　·　菜单 `TTP/Smart Tile`
 
-```mermaid
-flowchart LR
-    N["TTP Smart Tile Interactive Crop"]
-    A["image · COMBO<br/>layout_json · STRING<br/>default_pad · INT<br/>default_blend · INT<br/>另有 10 项"] -->|必填| N
-    B["source_image · IMAGE<br/>vision_model · MODEL<br/>vision_conditioning · CONDITIONING<br/>clip · CLIP<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["source_image · IMAGE<br/>tiles · IMAGE<br/>tile_set · TTP_SMART_TILE_SET<br/>tile_meta · TTP_SMART_TILE_META<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP Smart Tile Interactive Crop · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -138,15 +110,7 @@ flowchart LR
 
 工作流标识 `TTP_Smart_Tile_Loop_Collect_Experimental`　·　菜单 `TTP/Smart Tile`
 
-```mermaid
-flowchart LR
-    N["TTP Smart Tile Loop Collect"]
-    A["tile_task · TTP_SMART_TILE_TASK<br/>processed_image · IMAGE"] -->|必填| N
-    N -->|输出| Z["tile_set · TTP_SMART_TILE_SET<br/>done · BOOLEAN<br/>next_index · INT<br/>status · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP Smart Tile Loop Collect · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -163,17 +127,7 @@ flowchart LR
 
 工作流标识 `TTP_Smart_Tile_Loop_Source_Experimental`　·　菜单 `TTP/Smart Tile`
 
-```mermaid
-flowchart LR
-    N["TTP Smart Tile Loop Source"]
-    A["tile_set · TTP_SMART_TILE_SET<br/>session_id · STRING<br/>restart_request · INT<br/>loop_request · INT"] -->|必填| N
-    B["clip · CLIP"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>tile_task · TTP_SMART_TILE_TASK<br/>index · INT<br/>count · INT<br/>另有 9 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP Smart Tile Loop Source · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -202,17 +156,7 @@ flowchart LR
 
 工作流标识 `TTP_Smart_Tile_Output_Size_Estimate_Experimental`　·　菜单 `TTP/Smart Tile`
 
-```mermaid
-flowchart LR
-    N["TTP Smart Tile Output Size Estimate"]
-    A["tile_set · TTP_SMART_TILE_SET<br/>scale_strategy · COMBO"] -->|必填| N
-    B["source_image · IMAGE<br/>done · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["output_scale · FLOAT<br/>width · INT<br/>height · INT<br/>scale_x · FLOAT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP Smart Tile Output Size Estimate · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -233,15 +177,7 @@ flowchart LR
 
 工作流标识 `TTP_Smart_Tile_Prompt_Override_Experimental`　·　菜单 `TTP/Smart Tile`
 
-```mermaid
-flowchart LR
-    N["TTP Smart Tile Prompt Override"]
-    A["tile_set · TTP_SMART_TILE_SET<br/>selector_type · COMBO<br/>selector · STRING<br/>unmatched_mode · COMBO<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["tile_set · TTP_SMART_TILE_SET<br/>override_json · STRING<br/>summary · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP Smart Tile Prompt Override · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -264,17 +200,7 @@ flowchart LR
 
 工作流标识 `TTP_Smart_Tile_QwenVL_Prompt_Set_Builder_Experimental`　·　菜单 `TTP/Smart Tile`
 
-```mermaid
-flowchart LR
-    N["TTP Smart Tile QwenVL Prompt Set Builder"]
-    A["reference_image_mode · COMBO<br/>system_prompt · STRING<br/>tile_instruction · STRING<br/>global_prompt · STRING<br/>另有 10 项"] -->|必填| N
-    B["tile_set · TTP_SMART_TILE_SET<br/>reference_image · IMAGE<br/>qwen_vl_model · TTP_QWENVL3_MODEL"] -->|可选| N
-    N -->|输出| Z["tile_set · TTP_SMART_TILE_SET<br/>prompt_set_json · STRING<br/>summary · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP Smart Tile QwenVL Prompt Set Builder · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -305,15 +231,7 @@ flowchart LR
 
 工作流标识 `TTP_Smart_Tile_Save_Final_Image_Experimental`　·　菜单 `TTP/Smart Tile`
 
-```mermaid
-flowchart LR
-    N["TTP Smart Tile Save Final Image"]
-    A["images · IMAGE<br/>done · BOOLEAN<br/>filename_prefix · STRING"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP Smart Tile Save Final Image · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -329,15 +247,7 @@ flowchart LR
 
 工作流标识 `TTP_Smart_Tile_Semantic_Rank_Experimental`　·　菜单 `TTP/Smart Tile`
 
-```mermaid
-flowchart LR
-    N["TTP Smart Tile Semantic Rank"]
-    A["tile_set · TTP_SMART_TILE_SET<br/>rank_policy · COMBO<br/>apply_composite_rank · BOOLEAN<br/>face_bias · FLOAT<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["tile_set · TTP_SMART_TILE_SET<br/>semantic_report · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP Smart Tile Semantic Rank · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

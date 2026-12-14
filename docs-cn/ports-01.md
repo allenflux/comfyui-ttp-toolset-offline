@@ -1,4 +1,4 @@
-# Comfyui\_TTP\_Toolset · 接线图册
+# TTP Toolset · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `TTP_condtobatch`　·　菜单 `TTP/Conditioning`
 
-```mermaid
-flowchart LR
-    N["TTP_cond to batch"]
-    A["conditionings · CONDITIONING"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP_cond to batch · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -42,15 +34,7 @@ flowchart LR
 
 工作流标识 `TTP_condsetarea_merge`　·　菜单 `TTP/Conditioning`
 
-```mermaid
-flowchart LR
-    N["TTP_condsetarea_merge"]
-    A["conditioning_batch · CONDITIONING<br/>coordinates · LIST<br/>strength · FLOAT"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP_condsetarea_merge · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -65,15 +49,7 @@ flowchart LR
 
 工作流标识 `TTP_condsetarea_merge_test`　·　菜单 `TTP/Conditioning`
 
-```mermaid
-flowchart LR
-    N["TTP_condsetarea_merge_test"]
-    A["conditioning_batch · CONDITIONING<br/>coordinates · LIST<br/>group_size · INT<br/>strength · FLOAT"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP_condsetarea_merge_test · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -89,15 +65,7 @@ flowchart LR
 
 工作流标识 `TTP_CoordinateSplitter`　·　菜单 `TTP/Conditioning`
 
-```mermaid
-flowchart LR
-    N["TTP_CoordinateSplitter"]
-    A["Positions · LIST"] -->|必填| N
-    N -->|输出| Z["Coordinates · LIST"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP_CoordinateSplitter · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -110,17 +78,7 @@ flowchart LR
 
 工作流标识 `TTP_Expand_And_Mask`　·　菜单 `TTP/Image`
 
-```mermaid
-flowchart LR
-    N["TTP_Expand_And_Mask"]
-    A["image · IMAGE<br/>fill_mode · COMBO<br/>fill_alpha_decision · BOOLEAN<br/>fill_color · STRING"] -->|必填| N
-    B["expand_left · BOOLEAN<br/>expand_right · BOOLEAN<br/>expand_top · BOOLEAN<br/>expand_bottom · BOOLEAN<br/>另有 4 项"] -->|可选| N
-    N -->|输出| Z["EXPANDED_IMAGE · IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP_Expand_And_Mask · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -145,15 +103,7 @@ flowchart LR
 
 工作流标识 `TTP_Image_Assy`　·　菜单 `TTP/Image`
 
-```mermaid
-flowchart LR
-    N["TTP_Image_Assy"]
-    A["tiles · IMAGE<br/>positions · LIST<br/>original_size · TUPLE<br/>grid_size · TUPLE<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["RECONSTRUCTED_IMAGE · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP_Image_Assy · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -170,15 +120,7 @@ flowchart LR
 
 工作流标识 `TTP_Image_Tile_Batch`　·　菜单 `TTP/Image`
 
-```mermaid
-flowchart LR
-    N["TTP_Image_Tile_Batch"]
-    A["image · IMAGE<br/>tile_width · INT<br/>tile_height · INT"] -->|必填| N
-    N -->|输出| Z["IMAGES · IMAGE<br/>POSITIONS · LIST<br/>ORIGINAL_SIZE · TUPLE<br/>GRID_SIZE · TUPLE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP_Image_Tile_Batch · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -196,15 +138,7 @@ flowchart LR
 
 工作流标识 `TTP_Tile_image_size`　·　菜单 `TTP/Image`
 
-```mermaid
-flowchart LR
-    N["TTP_Tile_image_size"]
-    A["image · IMAGE<br/>width_factor · INT<br/>height_factor · INT<br/>overlap_rate · FLOAT"] -->|必填| N
-    N -->|输出| Z["tile_width · INT<br/>tile_height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP_Tile_image_size · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -221,15 +155,7 @@ flowchart LR
 
 工作流标识 `TTP_QwenVL3_Local_Loader_Experimental`　·　菜单 `TTP/Smart Tile`
 
-```mermaid
-flowchart LR
-    N["TTP QwenVL3 Local Loader"]
-    A["model_file · COMBO<br/>model_family · COMBO<br/>device · COMBO"] -->|必填| N
-    N -->|输出| Z["qwen_vl_model · TTP_QWENVL3_MODEL<br/>info · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP QwenVL3 Local Loader · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -245,17 +171,7 @@ flowchart LR
 
 工作流标识 `TTP_Smart_Tile_Assemble_Experimental`　·　菜单 `TTP/Smart Tile`
 
-```mermaid
-flowchart LR
-    N["TTP Smart Tile Assemble"]
-    A["blend_multiplier · FLOAT<br/>output_scale · FLOAT<br/>use_priority · BOOLEAN<br/>tile_alignment · COMBO<br/>另有 18 项"] -->|必填| N
-    B["sampled_tiles · IMAGE<br/>tile_meta · TTP_SMART_TILE_META<br/>tile_set · TTP_SMART_TILE_SET<br/>base_image · IMAGE<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>weight_preview · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TTP Smart Tile Assemble · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
